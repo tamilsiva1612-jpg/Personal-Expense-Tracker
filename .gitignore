@@ -1,0 +1,10 @@
+target/
+out/
+*.class
+*.log
+hs_err_pid*.log
+*.csv
+.env
+.idea/
+.vscode/
+.DS_Store
